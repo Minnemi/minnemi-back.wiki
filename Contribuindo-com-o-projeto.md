@@ -5,7 +5,7 @@ Antes de começar, verifique se você tem o [Docker](https://www.docker.com/) in
 1. Faça um "fork" do repositório [Minnemi Backend](https://github.com/Minnemi/minnemi-back);
 2. Faça um clone do repositório em uma pasta do seu computador;
 ```
-git clone https://github.com/{{seu-username}}/minnemi-back.git)
+git clone https://github.com/{{seu-username}}/minnemi-back.git
 ```
 3. Acesse a pasta com o clone da aplicação;
 ```
