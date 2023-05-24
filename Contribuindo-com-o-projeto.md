@@ -1,4 +1,4 @@
-## Como clonando e inicializando
+## Clonando e inicializando aplicação
 Antes de começar, verifique se você tem o [Docker](https://www.docker.com/) instalado e configurado no seu computador.
 
 #### Siga as seguintes etapas:
