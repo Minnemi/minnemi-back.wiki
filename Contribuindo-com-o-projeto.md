@@ -47,11 +47,11 @@ git pull origin develop
 7. Resolva os conflitos no código;
 8. Adicione as modificações na staged área para que você possa realizar o commit;
 ```
-git add [caminho-dos-arquivos-modificados]
+git add .
 ```
 9. Realize o commit nas modificações seguindo nosso padrão, confira [commit patterns](https://dev.to/renatoadorno/padroes-de-commits-commit-patterns-41co)
 ```
-git commit -m [descre-sua-modificação]
+git commit -m [descreva-sua-modificação]
 ```
 10. Realize o push das atualizações para o seu repositório;
 ```
