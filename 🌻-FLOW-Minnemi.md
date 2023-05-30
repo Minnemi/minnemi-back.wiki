@@ -1,3 +1,5 @@
+# 🌻 Siga o FLOW
+
 ## **🤔 Como participo?**
 Faça um `fork`, o `fork` é basicamento a cópia do nosso repositório em seu próprio GitHub, onde você pode seguir seu próprio fluxo de desenvolvimento. Caso queira nos enviar suas alterações, você `DEVE` seguir alguns padrões!.
 
@@ -163,6 +165,3 @@ Explicando:
 ## **🎊 Congratulations!**
 Adicione a descrição da pull-request detalhando todas as alterações que ela faz e envie a requisição.
 > 🆙 Nessa etapa, a descrição pode ser no seu idioma de domínio para que a escrita fique melhor, o meu é português brasileiro.
-
----
-[![💌 Sobre a Minnemi](https://github.com/Minnemi/.github/blob/main/profile/banner.png?raw=true)](https://github.com/orgs/Minnemi)
