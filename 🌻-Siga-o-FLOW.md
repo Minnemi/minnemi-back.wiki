@@ -2,12 +2,12 @@
 Faça um `fork`, o `fork` é basicamento a cópia do nosso repositório em seu próprio GitHub, onde você pode seguir seu próprio fluxo de desenvolvimento. Caso queira nos enviar suas alterações, você `DEVE` seguir alguns padrões!.
 
 ## **📋 Regras**
-- Sincronize sua branch antes de criar uma `pull-request`. [veja como](#quando-sincronizar-as-branchs)
-- Siga os padrões para nomear uma branch. [veja como](#crie-uma-nova-branch)
-- Siga os padrões de commit. [veja como](#staged---commit)
+- Sincronize sua branch antes de criar uma `pull-request`. [veja como](#-quando-sincronizar-as-branchs)
+- Siga os padrões para nomear uma branch. [veja como](#-crie-uma-nova-branch)
+- Siga os padrões de commit. [veja como](#-staged---commit)
 
 ## **🤔 Quando sincronizar as branchs?**
-Essa etapa é muito importante para encontrar conflitos entre os códigos e é aconselhado realizar essa sincronização todos os dias antes de continuar a realizar as alterações no código e `OBRIGATÓRIO` sempre que pretender criar uma `pull-request`. Neste WORKFLOW você pode conferir em ["Sincronizando branchs"](#sincronizando-branchs).
+Essa etapa é muito importante para encontrar conflitos entre os códigos e é aconselhado realizar essa sincronização todos os dias antes de continuar a realizar as alterações no código e `OBRIGATÓRIO` sempre que pretender criar uma `pull-request`. Neste WORKFLOW você pode conferir em ["Sincronizando branchs"](#-sincronizando-as-branchs).
 
 ## **🔀 FORK**
 Crie um `fork` do nosso repositório para o seu GitHub e então clone seu novo repositório no seu ambiente de desenvolvimento, você pode usar seu terminal de preferência (GitBash, cmd):
@@ -114,7 +114,7 @@ A descrição do commit deve estar em inglês e deixar explícito a principal al
   - "chore: includes the .env file in the .gitignore"
   - "chore: inclui o arquivo .env no .gitignore"
 
-## **🔄 Sincronizando branchs**
+## **🔄 Sincronizando as branchs**
 Após realizar todas as suas alterações, chegou a hora de verificar se não há conflitos para resolver.
 
 Primeiro, certifique-se de que seu repositório local está na branch `develop` e então execute o comando para baixar as mudanças e atualizar sua branch principal de desenvolvimento:
