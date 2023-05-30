@@ -1,4 +1,4 @@
-# 🌻 Siga o FLOW
+# 🌻 FLOW Minnemi
 
 ## **🤔 Como participo?**
 Faça um `fork`, o `fork` é basicamento a cópia do nosso repositório em seu próprio GitHub, onde você pode seguir seu próprio fluxo de desenvolvimento. Caso queira nos enviar suas alterações, você `DEVE` seguir alguns padrões!.
