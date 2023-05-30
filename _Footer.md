@@ -1,1 +1,0 @@
-[![💌 Sobre a Minnemi](https://github.com/Minnemi/.github/blob/main/profile/banner.png?raw=true)](https://github.com/orgs/Minnemi)
