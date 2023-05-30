@@ -1,4 +1,4 @@
-## **Como participo?**
+## **🤔 Como participo?**
 Faça um `fork`, o `fork` é basicamento a cópia do nosso repositório em seu próprio GitHub, onde você pode seguir seu próprio fluxo de desenvolvimento. Caso queira nos enviar suas alterações, você `DEVE` seguir alguns padrões!.
 
 ## **📋 Regras**
@@ -6,10 +6,10 @@ Faça um `fork`, o `fork` é basicamento a cópia do nosso repositório em seu p
 - Siga os padrões para nomear uma branch. [veja como](#crie-uma-nova-branch)
 - Siga os padrões de commit. [veja como](#staged---commit)
 
-## **Quando sincronizar as branchs?**
-> Essa etapa é muito importante para encontrar conflitos entre os códigos e é aconselhado realizar essa sincronização todos os dias antes de continuar a realizar as alterações no código e `OBRIGATÓRIO` sempre que pretender criar uma `pull-request`. Neste WORKFLOW você pode conferir em ["Sincronizando branchs"](#sincronizando-branchs).
+## **🤔 Quando sincronizar as branchs?**
+Essa etapa é muito importante para encontrar conflitos entre os códigos e é aconselhado realizar essa sincronização todos os dias antes de continuar a realizar as alterações no código e `OBRIGATÓRIO` sempre que pretender criar uma `pull-request`. Neste WORKFLOW você pode conferir em ["Sincronizando branchs"](#sincronizando-branchs).
 
-## **FORK**
+## **🔀 FORK**
 Crie um `fork` do nosso repositório para o seu GitHub e então clone seu novo repositório no seu ambiente de desenvolvimento, você pode usar seu terminal de preferência (GitBash, cmd):
 
 Clonando repositório
@@ -18,9 +18,9 @@ Clonando repositório
 $ git clone https://github.com/Minnemi/minnemi-front.git
 ```
 
-## **Instalando as dependências e executando a aplicação**
+## **🔄 Instalando as dependências e executando a aplicação**
 
-> ⚠ Observação:
+> ⚠️ Observação:
 > - Realizar a instalação das dependências pode mudar de acordo com a linguagem, ferramenta ou padrão de desenvolvimento.
 > - Cada repositório terá um README.md próprio que te ensina a instalar os recursos necessários para concluir este passo.
 > - Para este exemplo, nós estamos usando o repositório minnemi-front.
@@ -44,7 +44,7 @@ $ npm run dev
 $ yarn dev
 ```
 
-## **Realizando as modificações**
+## **✏️ Realizando as modificações**
 A primeira coisa a se fazer é adicionar o nosso repositório como um "remote" adicional do seu repositório local com Git, isso é para facilitar a sincronização entre as branchs principals de desenvolvimento da minnemi e do seu `fork`.
 
 Adicionando um repositório remoto com o Git:
@@ -64,7 +64,7 @@ Você verá algo assim na lista de configurações
 Você também pode encontrar o repositório remoto padrão nessa lista
 `remote.origin.url=https://github.com/viniciuscosmome/minnemi-front.git`
 
-## **Crie uma nova branch**
+## **📂 Crie uma nova branch**
 Crie uma branch para começar a adicionar suas alterações, Siga nosso padrão para criar uma branch descritiva:
 ```Bash
 # git checkout -b [tipo-de-alteração]/[o-que-ela-altera]
@@ -76,7 +76,7 @@ Tipo de alteração:
 - chore: altera uma funcinoalidade existente
 - fix: resolve um problema
 
-## **Staged -> Commit**
+## **💾 Staged -> Commit**
 A cada etapa concluída da sua alteração é aconselhado realizar um "commit". Isso serve para que você possa apagar o que está fazendo e ainda manter as alterações anteriores.
 
 Siga essa etapas:
@@ -114,7 +114,7 @@ A descrição do commit deve estar em inglês e deixar explícito a principal al
   - "chore: includes the .env file in the .gitignore"
   - "chore: inclui o arquivo .env no .gitignore"
 
-## **Sincronizando branchs**
+## **🔄 Sincronizando branchs**
 Após realizar todas as suas alterações, chegou a hora de verificar se não há conflitos para resolver.
 
 Primeiro, certifique-se de que seu repositório local está na branch `develop` e então execute o comando para baixar as mudanças e atualizar sua branch principal de desenvolvimento:
@@ -142,14 +142,14 @@ $ git merge develop
 
 Resolva os conflitos, se existir, e então realize o commit das mudanças.
 
-## **Enviando sua alteração para seu repositório GitHub (o `fork`)**
+## **🚀 Enviando sua alteração para seu repositório GitHub (o `fork`)**
 Enviando alterações
 ```Bash
 # git push [repo-remoto] [nome-da-branch-atual]
 $ git push origin feature/example-branch
 ```
 
-## **Pull-request**
+## **🔃 Pull-request**
 Acesse seu repositório no GitHub, acesse a branch que acabou de enviar e crie um pull-request
 <img width="75%" src="https://user-images.githubusercontent.com/48590313/241337789-2d2f5013-affa-4769-ac45-8c4e86abdba3.png" />
 <img width="75%" src="https://user-images.githubusercontent.com/48590313/241337798-bb5b0fac-d732-4415-9dcd-1a27b8f23b5e.png" />
@@ -160,9 +160,9 @@ Explicando:
 - head repository: repositório do remetente (seu repo)
 - compare: a branch com as alterações que você deseja enviar
 
-## **Congratulations 🎊**
+## **🎊 Congratulations!**
 Adicione a descrição da pull-request detalhando todas as alterações que ela faz e envie a requisição.
 > 🆙 Nessa etapa, a descrição pode ser no seu idioma de domínio para que a escrita fique melhor, o meu é português brasileiro.
 
 ---
-[ 💮 Sobre a Minnemi](https://github.com/orgs/Minnemi)
+[![💌 Sobre a Minnemi](https://github.com/Minnemi/.github/blob/main/profile/banner.png?raw=true)](https://github.com/orgs/Minnemi)
