@@ -4,7 +4,7 @@ Faça um `fork`, o `fork` é basicamento a cópia do nosso repositório em seu p
 ## **📋 Regras**
 - Sincronize sua branch antes de criar uma `pull-request`. [veja como](#quando-sincronizar-as-branchs)
 - Siga os padrões para nomear uma branch. [veja como](#crie-uma-nova-branch)
-- Siga os padrões de commit. [veja](#staged---commit)
+- Siga os padrões de commit. [veja como](#staged---commit)
 
 ## **Quando sincronizar as branchs?**
 > Essa etapa é muito importante para encontrar conflitos entre os códigos e é aconselhado realizar essa sincronização todos os dias antes de continuar a realizar as alterações no código e `OBRIGATÓRIO` sempre que pretender criar uma `pull-request`. Neste WORKFLOW você pode conferir em ["Sincronizando branchs"](#sincronizando-branchs).
